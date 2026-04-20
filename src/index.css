@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* Anda bisa menambahkan utility custom di bawahnya jika perlu */
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased;
+  }
+}
